@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Potong Rambut</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Booking Potong Rambut</h2>
+
+    <form id="bookingForm">
+        <label>Nama</label>
+        <input type="text" id="nama" required>
+
+        <label>No. HP</label>
+        <input type="tel" id="hp" required>
+
+        <label>Pilih Layanan</label>
+        <select id="layanan">
+            <option>Potong Rambut</option>
+            <option>Potong + Cuci</option>
+            <option>Potong + Styling</option>
+        </select>
+
+        <label>Tanggal</label>
+        <input type="date" id="tanggal" required>
+
+        <label>Jam</label>
+        <input type="time" id="jam" required>
+
+        <button type="submit">Booking Sekarang</button>
+    </form>
+
+    <div id="hasil"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
